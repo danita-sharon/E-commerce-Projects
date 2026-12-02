@@ -161,15 +161,19 @@ class ProductClass extends Database {
 
   // FEATURED PRODUCTS
 
-  public function getFeaturedProducts() {
+  public function getFeaturedProducts($limit = 6) {
     $sql = "SELECT p.*, c.cat_name, b.brand_name
             FROM products p
             LEFT JOIN categories c ON p.product_cat = c.cat_id
             LEFT JOIN brands b ON p.product_brand = b.brand_id
-            ORDER BY p.product_id DESC";
+            ORDER BY RAND()
+            LIMIT ?";
 
-    $result = $this->conn->query($sql);
-    return $result->fetch_all(MYSQLI_ASSOC);
+    $stmt = $this->conn->prepare($sql);
+    $stmt->bind_param("i", $limit);
+    $stmt->execute();
+
+    return $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
   }
 
 

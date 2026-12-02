@@ -1,10 +1,9 @@
-
 <?php
 require_once __DIR__ . '/../core/core.php';
 require_once __DIR__ . '/../controllers/CartController.php';
 
 $cartController = new CartController();
-$ip = get_ip();
+$ip = $_SERVER['REMOTE_ADDR'];
 
 $cartItems = $cartController->getCartItems($ip);
 $cartTotal = $cartController->getCartTotal($ip);

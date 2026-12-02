@@ -1,16 +1,18 @@
 <?php
-require_once __DIR__ . '/../../core/core.php';
+ini_set('display_errors', 1);
+error_reporting(E_ALL);
+// Automatically detect whether Shoppn is running locally or on the school server.
+$base_url = '/shoppn';
+
+if (strpos($_SERVER['SCRIPT_NAME'], '/~danita.quarshie/shoppn/') !== false) {
+    $base_url = '/~danita.quarshie/shoppn';
+}
+
+// Load cart controller and get cart count.
 require_once __DIR__ . '/../../controllers/CartController.php';
-
-$base_url = base_url();
-
 $cartController = new CartController();
-$ip = get_ip();
-
-$cartCount = $cartController->getCartCount($ip);
-$cartTotal = $cartController->getCartTotal($ip);
+$cartCount = $cartController->getCartCount($_SERVER['REMOTE_ADDR']);
 ?>
-
 
 <!DOCTYPE html>
 <html lang="en">
@@ -41,6 +43,11 @@ $cartTotal = $cartController->getCartTotal($ip);
             >
             <button type="submit">Search</button>
         </form>
+
+        <!-- CART -->
+        <a href="<?php echo $base_url; ?>/views/cart.php">
+            🛒 Cart (<?php echo (int)$cartCount; ?>)
+        </a>
 
         <?php if (is_logged_in()): ?>
 
@@ -75,17 +82,4 @@ $cartTotal = $cartController->getCartTotal($ip);
         <?php endif; ?>
 
     </nav>
-
-
-<div class="cart-summary">
-    <span>🛒 Shopping Cart — Total Items:
-        <?php echo $cartCount; ?>
-        | Total Price: GH₵
-        <?php echo number_format($cartTotal, 2); ?>
-    </span>
-
-    <a href="<?php echo $base_url; ?>/views/cart.php">
-        Go to Cart →
-    </a>
-</div>
 </header>
