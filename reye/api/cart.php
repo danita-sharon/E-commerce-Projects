@@ -1,8 +1,16 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for handling cart requests and validating incoming data.
+ *
+ * Independently developed:
+ * - Implemented the cart API endpoint and integrated it with the website's existing cart functionality to handle customer cart actions.
+ */
 // Bag API: add, update and remove items (called by app.js)
 // Returns JSON so the page can update without reloading.
-// =========================================================
 require_once __DIR__ . '/../includes/functions.php';
 require_once __DIR__ . '/../includes/cart.php';
 header('Content-Type: application/json');
