@@ -1,10 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Guidance on header organisation, navigation and responsive behaviour.
+ *
+ * Independently developed:
+ * - Developed the reusable website header and customised its navigation, branding and layout to provide a consistent experience across the different pages.
+ */
 // Site header: included at the top of every customer page.
-// Before including, a page can set:
-//   $page_title  - text for the browser tab
-//   $active      - which nav link to underline (shop, pouches, bespoke, about)
-// =========================================================
 require_once __DIR__ . '/functions.php';
 
 $page_title = $page_title ?? 'Exquisitely handmade';
