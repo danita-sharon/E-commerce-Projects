@@ -1,7 +1,11 @@
--- =========================================================
--- REYE - Handmade footwear and pouches
--- Database: reye_db  (MySQL / MariaDB)
--- =========================================================
+-- AI Contribution: 30%
+-- Independent Contribution: 70%
+--
+-- AI-assisted sections:
+-- - Guidance on database table structures, relationships and initial sample data.
+--
+-- Independently developed:
+--  Defined the product categories, delivery regions and fees, selected the promotional code and replaced the sample products with Reye's actual product information and images.
 
 SET FOREIGN_KEY_CHECKS = 0;
 DROP TABLE IF EXISTS payments, order_items, orders, wishlist, product_colours,
