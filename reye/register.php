@@ -48,20 +48,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $stmt = $pdo->prepare('INSERT INTO users (full_name, email, phone, password_hash) VALUES (?, ?, ?, ?)');
         $stmt->execute([$old['full_name'], $old['email'], $old['phone'], password_hash($password, PASSWORD_DEFAULT)]);
 
-        // Log them straight in
-        session_regenerate_id(true);
-        $_SESSION['user'] = [
-            'id'        => (int) $pdo->lastInsertId(),
-            'full_name' => $old['full_name'],
-            'email'     => $old['email'],
-            'phone'     => $old['phone'],
-            'role'      => 'customer',
-        ];
-        flash('success', 'Welcome to the Reye fam, ' . explode(' ', $old['full_name'])[0] . '.');
-        $next = $_SESSION['after_login'] ?? null;
-        unset($_SESSION['after_login']);
-        $next ? header('Location: ' . $next) : redirect('account.php');
-        exit;
+        // Do NOT log them in: they must log in on the login page first.
+        // Keep any page they were heading to so login can send them there.
+        flash('success', 'Your account has been created. Please log in to continue.');
+        redirect('login.php');
     }
 }
 
