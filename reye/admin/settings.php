@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on managing delivery fees, promotional codes and administrator password changes.
+ *
+ * Independently developed:
+ * - Configured the business delivery regions and fees and integrated the administrative settings needed to manage Reye's store operations.
+ */
 // Settings: delivery fees, promo codes, admin password
-// =========================================================
 require_once __DIR__ . '/_init.php';
 
 $pwErrors = [];
