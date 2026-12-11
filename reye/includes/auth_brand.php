@@ -1,6 +1,14 @@
 <?php
-// Brand panel shown beside the login and sign-up forms.
-// Set $auth_heading before including.
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on authentication handling and applying brand-related settings.
+ *
+ * Independently developed:
+ * - Integrated the authentication and branding functionality with the existing application to maintain consistency across the website.
+ */
 ?>
 <aside class="auth-brand">
   <svg class="logo"><use href="#reye-logo"/></svg>
