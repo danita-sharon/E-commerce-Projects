@@ -1,9 +1,14 @@
 <?php
-// =========================================================
-// Safe image uploads (product photos)
-// - only real JPG, PNG or WebP images, max 4 MB
-// - saved with a random name, so nobody can guess or overwrite files
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on image upload handling, file validation and storage.
+ *
+ * Independently developed:
+ * - Integrated the reusable upload functionality with the website's product management features to support product image uploads and consistent file handling.
+ */
 
 const UPLOAD_MAX_BYTES = 4 * 1024 * 1024;
 const UPLOAD_TYPES = ['image/jpeg' => 'jpg', 'image/png' => 'png', 'image/webp' => 'webp'];
