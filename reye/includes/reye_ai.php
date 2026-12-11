@@ -1,15 +1,17 @@
 <?php
-// =========================================================
-// Reye AI: the brain behind the chat bubble
-//
-// 1. Built-in answers using LIVE data from the database
-//    (products, prices, stock, delivery fees, orders).
-// 2. A short conversation to collect requests for things
-//    Reye doesn't make yet -> saved to customer_requests.
-// 3. Optional: if an Anthropic API key is set in config.php,
-//    open-ended questions go to Claude. Without a key, the
-//    built-in answers still cover everything.
-// =========================================================
+/*
+ * AI Contribution: 45%
+ * Independent Contribution: 55%
+ *
+ * AI-assisted sections:
+ * - Guidance on designing and developing the Reye AI chatbot, including its conversation flow, response handling and integration with the Claude AI model.
+ * - Assistance with implementing product searches, product recommendations, price and stock enquiries, size guidance, delivery information, payment enquiries and order tracking.
+ * - Guidance on creating a multi-step customer request feature that collects customer details and saves requests for products or services Reye does not currently offer.
+ * - Assistance with connecting the chatbot to live database information and structuring responses based on available products, prices, stock and delivery details.
+ *
+ * Independently developed:
+ * - Customised and integrated the AI assistant around Reye's products, services, brand identity and customer support needs, defining the information it provides and how it interacts with customers as well as testing the functionalities and improving reye ai.
+ */
 
 const AI_SIZE_TABLE = [36 => 23.0, 37 => 23.6, 38 => 24.3, 39 => 24.9, 40 => 25.4, 41 => 26.0, 42 => 26.7, 43 => 27.3, 44 => 28.0, 45 => 28.6];
 
