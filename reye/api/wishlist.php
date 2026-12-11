@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for wishlist request handling and validation.
+ *
+ * Independently developed:
+ * - Implemented the wishlist API endpoint and connected it to the website's existing wishlist functionality to manage customer selections.
+ */
 // Wishlist API: tap the heart to save or unsave a product
-// =========================================================
 require_once __DIR__ . '/../includes/functions.php';
 header('Content-Type: application/json');
 
