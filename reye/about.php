@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 10%
+ * Independent Contribution: 90%
+ *
+ * AI-assisted sections:
+ * - Minor suggestions for PHP page organisation.
+ *
+ * Independently developed:
+ * - Developed the page content, brand wording and presentation to communicate Reye's identity, background and products.
+ */
 // About Reye, the process, and delivery information
-// =========================================================
 require_once __DIR__ . '/includes/functions.php';
 
 $regions = $pdo->query('SELECT name, fee, free_over FROM delivery_regions ORDER BY fee')->fetchAll();
