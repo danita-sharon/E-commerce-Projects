@@ -1,10 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on Paystack webhook signature verification and event handling.
+ *
+ * Independently developed:
+ * - Implemented the webhook handling structure, attempted the Paystack configuration and investigated the port 443 restriction that prevented the setup from being saved.
+ */
 // Paystack webhook: Paystack's servers call this URL directly
-// when a payment succeeds (backup in case the customer closes
-// the page before verify.php runs).
-// Set it in Paystack: Settings -> API Keys & Webhooks -> Webhook URL
-// =========================================================
 require_once __DIR__ . '/includes/db.php';
 require_once __DIR__ . '/includes/payments.php';
 
