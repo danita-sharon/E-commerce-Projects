@@ -1,6 +1,16 @@
 <?php
-// The Reye logo as a reusable SVG symbol.
+// The Reye logo as a reusable SVG symbol./*
 // Anywhere on the site: <svg class="logo"><use href="#reye-logo"/></svg>
+/*
+ * AI Contribution: 10%
+ * Independent Contribution: 90%
+ *
+ * AI-assisted sections:
+ * - Minor guidance on displaying and reusing the brand logo.
+ *
+ * Independently developed:
+ * - Integrated the Reye brand logo into a reusable component to maintain consistent logo presentation across the website.
+ */
 ?>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="reye-logo" viewBox="0 0 332 407">
