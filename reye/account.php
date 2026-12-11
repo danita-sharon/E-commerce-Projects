@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising account information and displaying customer orders.
+ *
+ * Independently developed:
+ * - Implemented the account page and integrated the customer information and order display with the existing application.
+ */
 // My account: details and order history
-// =========================================================
 require_once __DIR__ . '/includes/functions.php';
 require_login();
 
