@@ -1,7 +1,15 @@
 <?php
-// =========================================================
-// Customers: who signed up and what they've ordered
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising and displaying customer records.
+ *
+ * Independently developed:
+ * - Developed the customer management page and selected the customer information displayed to help the business monitor its registered customers.
+ */
+// Customers: shows who signed up and what they've ordered
 require_once __DIR__ . '/_init.php';
 
 $q = trim($_GET['q'] ?? '');
