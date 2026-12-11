@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for wishlist organisation and item presentation.
+ *
+ * Independently developed:
+ * - Developed the wishlist page and integrated its functionality with the existing product structure, including testing item additions and removals.
+ */
 // Saved items (wishlist)
-// =========================================================
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/product_card.php';
 require_login();
