@@ -1,7 +1,15 @@
-/* =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - assistance with CSS implementation, responsive styling and organising reusable styling components.
+ *
+ * Independently developed:
+ * - Planned the website's visual identity,and also did the implememntation and  selected the black and gold colour scheme, chose the fonts based on Reye's branding and directed the overall appearance, layout and styling of the website.
+ */
    REYE - Main stylesheet
-   Colours, fonts and layout for the whole site
-   ========================================================= */
+  
 
 /* ---------- 1. Brand colours and fonts ---------- */
 :root {
