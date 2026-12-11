@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 10%
+ * Independent Contribution: 90%
+ *
+ * AI-assisted sections:
+ * - Minor suggestions for homepage organisation.
+ *
+ * Independently developed:
+ * - Designed the homepage presentation, selected the content and organised the sections to reflect Reye's brand identity and products.
+ */
 // REYE - Homepage
-// =========================================================
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/product_card.php';
 
