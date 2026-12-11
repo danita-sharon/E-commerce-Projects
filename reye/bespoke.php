@@ -1,8 +1,16 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on form validation and handling submitted bespoke requests.
+ *
+ * Independently developed:
+ * - Defined the bespoke service, selected the form fields and customised the request process to suit Reye's business operations.
+ */
 // Bespoke (custom-made) orders
 // Requests are saved to customer_requests for the admin to see.
-// =========================================================
 require_once __DIR__ . '/includes/functions.php';
 
 $errors = [];
