@@ -1,8 +1,15 @@
 <?php
-// =========================================================
-// Loaded at the top of every admin page.
-// Blocks anyone who is not logged in as an admin.
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on admin authentication checks and shared helper functions.
+ *
+ * Independently developed:
+ * - Integrated the shared admin initialisation logic, including access restrictions and session handling, to protect administrative pages from unauthorised access.
+ */
+// Loaded at the top of every admin page and Blocks anyone who is not logged in as an admin.
 require_once __DIR__ . '/../includes/functions.php';
 require_admin();
 
