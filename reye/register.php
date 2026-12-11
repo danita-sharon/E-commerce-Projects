@@ -1,7 +1,14 @@
 <?php
-// =========================================================
-// Create an account
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on registration form validation and handling submitted information.
+ *
+ * Independently developed:
+ * - Developed the registration process and modified the post-registration flow following lecturer feedback to require users to log in after creating an account.
+ */
 require_once __DIR__ . '/includes/functions.php';
 
 if (is_logged_in()) {
