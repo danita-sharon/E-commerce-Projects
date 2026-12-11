@@ -1,9 +1,14 @@
 <?php
-// =========================================================
-// Create (or update) the order, then hand back what the
-// Paystack popup needs. Totals are worked out HERE, never
-// taken from the browser.
-// =========================================================
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Guidance on JSON request processing, checkout validation and order handling.
+ *
+ * Independently developed:
+ * - Integrated the checkout endpoint with the existing order processing structure and adapted it to handle customer checkout information.
+ */
 require_once __DIR__ . '/../includes/functions.php';
 require_once __DIR__ . '/../includes/cart.php';
 require_once __DIR__ . '/../includes/payments.php';
