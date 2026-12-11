@@ -1,9 +1,18 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on reusable cart functions and managing cart operations.
+ *
+ * Independently developed:
+ * - Developed and integrated the shared cart functionality to support consistent item management and cart operations across the website.
+ */
 // Bag (shopping cart) helpers
 // The bag lives in the session: $_SESSION['cart'][key] = line
-// Prices are ALWAYS read from the database, never from the browser.
-// =========================================================
+// Prices are ALWAYS read from the database and never from the browser.
+
 
 // Total number of items in the bag
 function cart_count(): int
