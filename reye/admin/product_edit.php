@@ -1,9 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on product editing, colour management, photo uploads and the "Made for" setting.
+ *
+ * Independently developed:
+ * - Defined the product customisation options, including men, women and unisex categories, and adapted the editing functionality to Reye's product requirements.
+ */
 // Add or edit a product, its colours and photos
-// product_edit.php        -> new product
-// product_edit.php?id=3   -> edit product 3
-// =========================================================
 require_once __DIR__ . '/_init.php';
 require_once __DIR__ . '/../includes/uploads.php';
 
