@@ -1,8 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for product grid organisation and category filtering.
+ *
+ * Independently developed:
+ * - Designed the shop organisation, selected the product categories (Slides, Pouches and Women) and integrated the category structure with the product listings.
+ */
 // Shop: every product, with filters and sorting
-// ?cat=pouches or ?cat=slides opens on that category
-// =========================================================
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/product_card.php';
 
