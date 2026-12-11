@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for displaying and organising customer product requests.
+ *
+ * Independently developed:
+ * - Developed the request management page to allow customer product requests submitted through Reye to be viewed and managed from the admin area.
+ */
 // Requests inbox: bespoke orders and Reye AI requests
-// =========================================================
 require_once __DIR__ . '/_init.php';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
