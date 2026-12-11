@@ -1,8 +1,16 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on search request processing, input validation and returning matching results.
+ *
+ * Independently developed:
+ * - Implemented the search endpoint and integrated it with the product data to allow customers to find relevant items through the website.
+ */
 // Live search: returns up to 6 matching products as JSON.
 // Called by app.js as the customer types.
-// =========================================================
 require_once __DIR__ . '/../includes/functions.php';
 header('Content-Type: application/json');
 
