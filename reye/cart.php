@@ -1,7 +1,14 @@
 <?php
-// =========================================================
-// Your bag
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for cart calculations and order summary presentation.
+ *
+ * Independently developed:
+ * - Implemented the cart display and integrated item quantities, price calculations and cart updates with the existing application.
+ */
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/product_card.php';
 require_once __DIR__ . '/includes/cart.php';
