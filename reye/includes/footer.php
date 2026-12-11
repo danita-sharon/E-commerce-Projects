@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 10%
+ * Independent Contribution: 90%
+ *
+ * AI-assisted sections:
+ * - Minor suggestions for footer organisation and layout.
+ *
+ * Independently developed:
+ * - Designed and developed the reusable website footer, selecting the information, navigation links and brand elements displayed across the website.
+ */
 // Site footer: included at the bottom of every customer page.
-// =========================================================
 ?>
 </main>
 
