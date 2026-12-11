@@ -1,9 +1,14 @@
 <?php
-// =========================================================
-// Paystack helpers
-// The secret key is only ever used here, on the server.
-// =========================================================
-
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on Paystack API integration, payment verification, transaction handling and order fulfilment logic.
+ *
+ * Independently developed:
+ * - Integrated and customised the Paystack payment functions for Reye, including payment processing, order verification, stock updates, delivery fee calculations and promotional discounts.
+ */
 // Call the Paystack API and return the decoded JSON (or null on failure)
 function paystack_request(string $method, string $path, ?array $body = null): ?array
 {
