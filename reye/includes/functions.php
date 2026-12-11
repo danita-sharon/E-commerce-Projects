@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on implementing reusable helper functions, session security, CSRF protection and input/output handling.
+ *
+ * Independently developed:
+ * - Integrated and customised the shared functions for the Reye website, including user and admin authentication, session management, redirects, currency formatting, flash messages and WhatsApp links.
+ */
 // Shared helper functions: sessions, security, formatting
-// =========================================================
 require_once __DIR__ . '/db.php';
 
 // ---- On the live server, never show PHP error details to visitors ----
