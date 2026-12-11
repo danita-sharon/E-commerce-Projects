@@ -1,8 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Guidance on organising database credentials, application settings and payment configuration.
+ *
+ * Independently developed:
+ * - Configured the database connection details, application environment, website URL, business WhatsApp contact and Paystack test credentials to suit the Reye application.
+ */
 // REYE - Private settings
-// This file is listed in .gitignore, so it NEVER goes to GitHub.
-// =========================================================
 
 // ---- Database ----
 define('DB_HOST', 'localhost');
