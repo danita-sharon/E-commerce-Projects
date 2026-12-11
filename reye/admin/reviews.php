@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on review moderation and approval handling.
+ *
+ * Independently developed:
+ * - Implemented the review management page and established the approval process to give the business owner control over which customer reviews appear on the website.
+ */
 // Reviews: add real customer reviews, choose which ones show
-// =========================================================
 require_once __DIR__ . '/_init.php';
 
 $errors = [];
