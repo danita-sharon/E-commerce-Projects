@@ -1,7 +1,14 @@
 <?php
-// =========================================================
-// Log out (only by a form POST, so other sites can't log you out)
-// =========================================================
+/*
+ * AI Contribution: 10%
+ * Independent Contribution: 90%
+ *
+ * AI-assisted sections:
+ * - Minor guidance on secure logout handling.
+ *
+ * Independently developed:
+ * - Implemented session termination and POST-only logout handling and verified that users were properly logged out.
+ */
 require_once __DIR__ . '/includes/functions.php';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
