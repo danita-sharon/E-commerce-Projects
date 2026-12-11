@@ -1,8 +1,17 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 10%
+ * Independent Contribution: 90%
+ *
+ * AI-assisted sections:
+ * - Guidance on database connection handling and reusable database access.
+ *
+ * Independently developed:
+ * - Configured and integrated the database connection component to allow different parts of the application to communicate with the Reye database.
+ */
 // Database connection (PDO)
 // Every page that needs the database includes this file.
-// =========================================================
+
 require_once __DIR__ . '/../config/config.php';
 
 try {
