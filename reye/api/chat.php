@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Guidance on chat request handling, input validation and implementing the 40-messages-per-10-minutes rate limit.
+ *
+ * Independently developed:
+ * - Integrated the chat endpoint into Reye's website and configured its request handling and usage restrictions to support the chatbot feature.
+ */
 // Reye AI chat endpoint (called by the chat bubble)
-// =========================================================
 require_once __DIR__ . '/../includes/functions.php';
 require_once __DIR__ . '/../includes/reye_ai.php';
 header('Content-Type: application/json');
