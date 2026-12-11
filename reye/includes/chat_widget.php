@@ -1,4 +1,16 @@
-<?php // Reye AI chat bubble, shown on every customer page (included by footer.php) ?>
+
+<?php // Reye AI chat bubble, shown on every customer page  ?>
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Guidance on chatbot interface structure, message handling and integration.
+ *
+ * Independently developed:
+ * - Integrated and customised the Reye AI chat widget within the website, adapting its presentation and placement to match the store's design and customer support needs.
+ */
+
 <div class="ai" id="reyeAI">
   <button class="ai-launch" id="aiLaunch" aria-label="Chat with Reye AI" aria-expanded="false">
     <svg class="logo"><use href="#reye-logo"/></svg>
