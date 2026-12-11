@@ -1,8 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for product information display, colour selection and size guide presentation.
+ *
+ * Independently developed:
+ * - Selected product information, images and presentation details and customised the product page to match Reye's product offerings and theme and logo colours.
+ */
 // Product page: photos, colours, sizes, details
-// product.php?slug=onyx-slide
-// =========================================================
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/product_card.php';
 
