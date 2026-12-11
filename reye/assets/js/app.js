@@ -8,9 +8,6 @@
  * Independently developed:
  * - Integrated and customised the JavaScript functionality across the website, tested the interactive features and identified additional requirements, including the women's category filter.
  */
-   REYE - Site interactions
-   Search, product cards, bag, wishlist, filters, reviews
-   ========================================================= */
 
 const BASE = document.body.dataset.base;
 const CSRF = document.querySelector('meta[name="csrf-token"]').content;
