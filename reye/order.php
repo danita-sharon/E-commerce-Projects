@@ -1,8 +1,16 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising the order confirmation display.
+ *
+ * Independently developed:
+ * - Developed the order confirmation page and connected its display to the website's checkout and order processing flow.
+ */
 // Order confirmation and tracking
 // order.php?no=REYE-7F3A2C
-// =========================================================
 require_once __DIR__ . '/includes/functions.php';
 require_login();
 
