@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for handling newsletter submissions and validating customer information.
+ *
+ * Independently developed:
+ * - Implemented the newsletter subscription endpoint and integrated the submission process into Reye's website.
+ */
 // Newsletter sign-up (footer form)
-// =========================================================
 require_once __DIR__ . '/../includes/functions.php';
 header('Content-Type: application/json');
 
