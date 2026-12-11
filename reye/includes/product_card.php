@@ -1,10 +1,14 @@
 <?php
-// =========================================================
-// Product card: used on the homepage and the shop page.
-// Shows the photo (or a drawing if no photo yet), colours,
-// sizes and the Add to bag button.
-// =========================================================
-
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on reusable product card structure and displaying product information.
+ *
+ * Independently developed:
+ * - Developed the reusable product card component and customised the display of product images, names, prices and other product details across the shop.
+ */
 // Simple drawing used until real product photos are uploaded
 function product_art(string $categorySlug, string $main, string $accent): string
 {
