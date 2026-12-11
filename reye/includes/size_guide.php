@@ -1,4 +1,17 @@
-<?php // Size guide table, shared by the homepage, shop and product pages ?>
+<?php // Size guide table, shared by the homepage, shop and product pages/
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Guidance on organising the size guide and presenting footwear measurements.
+ * - Assistance with understanding UK and US footwear sizing standards and relating them to the size information displayed on the website.
+ *
+ * Independently developed:
+ * - Incorporated and customised the size guide for Reye's products, selecting the sizing information and presentation to help customers choose the correct footwear size.
+ */
+ 
+
 <div class="size-guide" id="sizeGuide">
   <table>
     <tr><th>EU</th><td>36</td><td>37</td><td>38</td><td>39</td><td>40</td><td>41</td><td>42</td><td>43</td><td>44</td><td>45</td></tr>
