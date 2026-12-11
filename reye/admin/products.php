@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for product listing and administration functionality.
+ *
+ * Independently developed:
+ * - Developed the product management page and organised the product information to allow the business owner to manage the store's available products.
+ */
 // Products: list, hide/show, delete
-// =========================================================
 require_once __DIR__ . '/_init.php';
 require_once __DIR__ . '/../includes/product_card.php';
 require_once __DIR__ . '/../includes/uploads.php';
