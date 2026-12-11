@@ -1,4 +1,12 @@
-# Private settings (passwords and Paystack secret key) - never upload to GitHub
+# Private settings (passwords and Paystack secret key) 
+# AI Contribution: 10%
+# Independent Contribution: 90%
+#
+# AI-assisted sections:
+# - Minor suggestions for excluding sensitive configuration files.
+#
+# Independently developed:
+# - Configured and reviewed the ignore rules to protect private settings and ensure config/config.php is excluded from GitHub.
 config/config.php
 
 # Product photos uploaded through the admin dashboard
