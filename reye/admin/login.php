@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on admin authentication and login validation.
+ *
+ * Independently developed:
+ * - Implemented the administrative login page and tested the authentication process to ensure access was restricted to authorised users.
+ */
 // Admin login (only accounts with role = admin get in)
-// =========================================================
 require_once __DIR__ . '/../includes/functions.php';
 
 if (is_admin()) {
