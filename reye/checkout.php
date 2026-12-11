@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on checkout processing and Paystack payment integration.
+ *
+ * Independently developed:
+ * - Developed the checkout flow, configured the selected payment options and tested transactions using Paystack's test environment.
+ */
 // Checkout: delivery details, promo code, pay with Paystack
-// =========================================================
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/product_card.php';
 require_once __DIR__ . '/includes/cart.php';
