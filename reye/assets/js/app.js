@@ -1,4 +1,13 @@
-/* =========================================================
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Guidance on implementing interactive features, including search, shopping bag, wishlist, filters, checkout calculations and Reye AI chat.
+ *
+ * Independently developed:
+ * - Integrated and customised the JavaScript functionality across the website, tested the interactive features and identified additional requirements, including the women's category filter.
+ */
    REYE - Site interactions
    Search, product cards, bag, wishlist, filters, reviews
    ========================================================= */
