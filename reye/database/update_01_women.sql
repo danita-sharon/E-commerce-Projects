@@ -1,7 +1,11 @@
--- =========================================================
--- Update 1: mark products as Men, Women or Unisex
--- Run once in phpMyAdmin (reye_db -> SQL tab).
--- =========================================================
+-- AI Contribution: 20%
+-- Independent Contribution: 80%
+--
+-- AI-assisted sections:
+-- - Guidance on adding the gender column and incorporating women's footwear sizes into the database.
+--
+-- Independently developed:
+-- - Incorporated the additional product classification and tested the Women filter to ensure the new category worked correctly.
 ALTER TABLE products
   ADD COLUMN gender ENUM('men','women','unisex') NOT NULL DEFAULT 'men' AFTER category_id;
 
