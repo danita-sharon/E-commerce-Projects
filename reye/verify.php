@@ -1,8 +1,15 @@
 <?php
-// =========================================================
-// After the Paystack popup says "paid", the browser comes here.
-// We ask Paystack directly whether the payment really happened.
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on Paystack transaction verification and server-side payment handling.
+ *
+ * Independently developed:
+ * - Implemented the payment verification process and connected successful transactions to order processing and customer confirmation.
+ */
+// After the Paystack popup says "paid", the browser comes here then We ask Paystack directly whether the payment really happened
 require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/payments.php';
 require_login();
