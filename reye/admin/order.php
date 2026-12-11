@@ -1,7 +1,15 @@
 <?php
-// =========================================================
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Guidance on order management, order detail presentation and status update handling.
+ *
+ * Independently developed:
+ * - Implemented the order management functionality, defined the available order statuses and integrated cancellation handling, including product restocking.
+ */
 // One order: details, payment record, update the status
-// =========================================================
 require_once __DIR__ . '/_init.php';
 
 $no = $_GET['no'] ?? '';
