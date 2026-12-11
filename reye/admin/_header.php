@@ -1,5 +1,15 @@
 <?php
 // Admin layout: sidebar menu + page content. Set $page_title and $nav before including.
+/*
+ * AI Contribution: 10%
+ * Independent Contribution: 90%
+ *
+ * AI-assisted sections:
+ * - Minor suggestions for shared admin layout organisation.
+ *
+ * Independently developed:
+ * - Developed the reusable admin header and footer components, including the navigation structure and layout used across the administration pages.
+ */
 $nav = $nav ?? '';
 $links = [
     'dashboard' => ['index.php', 'ti-layout-dashboard', 'Dashboard'],
