@@ -1,7 +1,14 @@
 <?php
-// =========================================================
-// Admin dashboard: today's picture of the shop
-// =========================================================
+/*
+ * AI Contribution: 20%
+ * Independent Contribution: 80%
+ *
+ * AI-assisted sections:
+ * - Suggestions for dashboard organisation and summary presentation.
+ *
+ * Independently developed:
+ * - Designed the admin dashboard and selected the key business figures and information needed to monitor Reye's overall store activity.
+ */
 require_once __DIR__ . '/_init.php';
 
 $revenue      = (float) $pdo->query("SELECT COALESCE(SUM(total), 0) FROM orders WHERE payment_status = 'paid' AND status <> 'cancelled'")->fetchColumn();
