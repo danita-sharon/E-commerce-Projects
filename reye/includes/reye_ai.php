@@ -306,7 +306,6 @@ function ai_save_request(PDO $pdo, array &$chat): array
     return ai_reply('Done! Your request is with the Reye team and they will reach out soon. Anything else?', ['Bestsellers', 'Delivery']);
 }
 
-// Optional: ask Claude for open-ended questions (only if a key is set in config.php)
 function ai_ask_claude(PDO $pdo, string $message, array $products, array &$chat): ?array
 {
     if (!defined('ANTHROPIC_API_KEY') || ANTHROPIC_API_KEY === '' || !function_exists('curl_init')) {
